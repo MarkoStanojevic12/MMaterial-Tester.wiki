@@ -26,3 +26,6 @@ Once rebuilt, Qt will automatically create the necessary `.qmlls.ini` files with
 ### References
 For more information, see the official Qt documentation:  
 [Qt QML Generate .qmlls.ini Variable (Qt 6.7)](https://doc.qt.io/qt-6.7/cmake-variable-qt-qml-generate-qmlls-ini.html)
+
+Official Qt-s setup tutorial:
+https://www.qt.io/blog/issues-with-qml-language-server-integration-in-qt-creator-14.0-and-15.0
