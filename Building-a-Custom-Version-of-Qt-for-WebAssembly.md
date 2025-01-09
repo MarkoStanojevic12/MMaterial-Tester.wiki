@@ -1,5 +1,3 @@
-# Building a Custom Version of Qt for WebAssembly
-
 This guide explains how to build and configure a custom version of Qt for WebAssembly (WASM). Starting with **Qt 6.7**, the official Qt builds for WASM are no longer installable via the `aqt` installer. Building your own version allows you to strip unnecessary features, resulting in a smaller binary.
 
 ---
